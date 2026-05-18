@@ -27,7 +27,7 @@
     "@menog-os/runtime-core": "workspace:*",
     "@menog-os/shared-types": "workspace:*",
     "fastify": "^4.28.1",
-    "zod": "^3.23.8"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "tsx": "^4.19.0"
