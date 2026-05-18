@@ -1,0 +1,27 @@
+{
+  "name": "@menog-os/pi-agent-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --build --dry",
+    "clean": "tsc --build --clean"
+  },
+  "dependencies": {
+    "@menog-os/ai-provider": "workspace:*",
+    "@menog-os/agent-kernel": "workspace:*",
+    "@menog-os/bonsai-model-registry": "workspace:*",
+    "@menog-os/event-bus": "workspace:*",
+    "@menog-os/policy-engine": "workspace:*",
+    "@menog-os/shared-types": "workspace:*"
+  }
+}

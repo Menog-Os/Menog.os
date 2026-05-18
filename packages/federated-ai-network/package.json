@@ -1,0 +1,24 @@
+{
+  "name": "@menog-os/federated-ai-network",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --build --dry",
+    "clean": "tsc --build --clean"
+  },
+  "dependencies": {
+    "@menog-os/event-bus": "workspace:*",
+    "@menog-os/shared-types": "workspace:*",
+    "@menog-os/policy-engine": "workspace:*"
+  }
+}

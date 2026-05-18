@@ -1,0 +1,22 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared-types" },
+    { "path": "packages/event-bus" },
+    { "path": "packages/local-store" },
+    { "path": "packages/policy-engine" },
+    { "path": "packages/agent-kernel" },
+    { "path": "packages/runtime-core" },
+    { "path": "packages/ai-provider" },
+    { "path": "packages/model-registry" },
+    { "path": "packages/bonsai-model-registry" },
+    { "path": "packages/pi-agent-bridge" },
+    { "path": "packages/supertonic-adapter" },
+    { "path": "packages/webgpu-ai-runtime" },
+    { "path": "packages/prismml-runtime" },
+    { "path": "packages/bonsai-context-memory" },
+    { "path": "packages/ai-compliance-engine" },
+    { "path": "packages/federated-ai-network" },
+    { "path": "packages/ai-runtime-dashboard" }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "menog-os",
+  "version": "0.1.0",
+  "description": "Menog OS open-core monorepo for local-first agentic runtime infrastructure.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@9.15.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Menog-Os/Menog.os.git"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "build": "pnpm phase1:check",
+    "typecheck": "tsc --build --dry && pnpm --filter \"./apps/*\" typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "format:check": "biome format .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "clean": "tsc --build --clean && node --run _clean:dist",
+    "_clean:dist": "rimraf packages/*/dist apps/*/dist",
+    "phase1:dev": "pnpm --filter @menog-os/runtime-daemon dev",
+    "phase1:test": "vitest run --reporter=verbose",
+    "phase1:build": "tsc --build && pnpm --filter \"./apps/*\" build",
+    "phase1:check": "tsc --build --dry && vitest run",
+    "turbo": "turbo"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^14.3.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "@vitest/coverage-v8": "^2.1.0",
+    "jsdom": "^25.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "turbo": "^2.3.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.0"
+  }
+}

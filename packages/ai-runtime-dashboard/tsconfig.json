@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../shared-types" },
+    { "path": "../event-bus" },
+    { "path": "../bonsai-model-registry" },
+    { "path": "../pi-agent-bridge" },
+    { "path": "../webgpu-ai-runtime" },
+    { "path": "../bonsai-context-memory" },
+    { "path": "../supertonic-adapter" },
+    { "path": "../policy-engine" }
+  ]
+}

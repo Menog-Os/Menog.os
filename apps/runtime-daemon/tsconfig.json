@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "composite": false
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/shared-types" },
+    { "path": "../../packages/event-bus" },
+    { "path": "../../packages/local-store" },
+    { "path": "../../packages/policy-engine" },
+    { "path": "../../packages/agent-kernel" },
+    { "path": "../../packages/runtime-core" },
+    { "path": "../../packages/ai-provider" },
+    { "path": "../../packages/ai-compliance-engine" },
+    { "path": "../../packages/federated-ai-network" },
+    { "path": "../../packages/ai-runtime-dashboard" }
+  ]
+}

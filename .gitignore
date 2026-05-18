@@ -1,0 +1,27 @@
+node_modules/
+
+# Build output
+dist/
+build/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Environment and local state
+.env
+.env.*
+!.env.example
+*.local
+
+# Package manager
+.pnpm-store/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated reports and local session artifacts
+*.pdf
+.claude/
+.specify/
